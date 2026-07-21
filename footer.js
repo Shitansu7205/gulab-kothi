@@ -8,7 +8,7 @@ document.write(`
 						<div class="col-lg-3 col-md-6">
 							<div class="single-widget">
 								<a href="index.html">
-									<img src="assets/gulab-images/logo.png" alt="Image" style="height:85px;border-radius:10px;">
+									<img src="assets/gulab-images/logobg.png" alt="Image" style="height:105px;border-radius:10px;">
 								</a>
 								<ul class="social-icon">
 									<li>
@@ -110,13 +110,17 @@ document.write(`
 									<li class="address">
 										<i class="flaticon-maps-and-flags"></i>
 										<span>Address</span>
-										117/1, Parao Ramnagar Road, Ward, Mauja, Katesar, Chandauli, Uttar Pradesh, India
+										Parao-Ramnagar Road, Near Ramada Katesar, Varanasi - 221008, Uttar Pradesh, India
+
 									</li>
 									<li class="address">
 										<i class="flaticon-call"></i>
 										<span>Phone</span>
-										<a href="tel:+917565004489">
-										+91 75650 04489
+										<a href="tel:+917565004488">
+										+91 7565004488
+										</a>,
+										<a href="tel:+917565004491">
+									+91 7565004491
 										</a>
 									</li>
 									<li class="address">
@@ -124,6 +128,9 @@ document.write(`
 										<span>Email</span>
 										<a href="mailto:reservations.gk@grapevinevaranasi.com">
                       reservations.gk@grapevinevaranasi.com
+										</a>,
+										<a href="mailto:info.gk@grapevinevaranasi.com">
+                      info.gk@grapevinevaranasi.com
 										</a>
 									</li>
 								</ul>
